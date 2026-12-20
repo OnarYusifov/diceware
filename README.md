@@ -1,5 +1,7 @@
 # Diceware Password Generator
 
+**Try it: [onaryusifov.github.io/diceware](https://onaryusifov.github.io/diceware/)**
+
 ## Overview
 
 Diceware Password Generator is a web-based application that creates strong, memorable passphrases using the Diceware method. By simulating dice rolls to select words from a predefined wordlist, it produces secure passwords that are easy to remember yet difficult to crack. The tool features a modern, dark-themed interface with animations and a responsive design.
